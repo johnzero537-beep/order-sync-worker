@@ -1,1 +1,1 @@
-import worker from "../_worker.js";export default worker;
+export default { async fetch(req, env, ctx) { try { const m = await import("../_worker.js"); return await m.default.fetch(req, env, ctx); } catch (e) { return new Response(String((e && e.stack) || e), { status: 500, headers: { "content-type": "text/plain; charset=utf-8" } }); } } };
