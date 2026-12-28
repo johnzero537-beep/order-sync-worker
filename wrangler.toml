@@ -1,9 +1,9 @@
 name = "order-sync-api"
 main = "src/index.js"
-compatibility_date = "2024-11-06"
+compatibility_date = "2025-01-01"
 workers_dev = true
 keep_vars = true
-compatibility_flags = []
+compatibility_flags = ["nodejs_compat"]
 
 [observability]
 enabled = true
@@ -11,12 +11,3 @@ enabled = true
 [[kv_namespaces]]
 binding = "KV"
 id = "728d7511ff5b45bca34babbc76eb2ce7"
-
-
-
-
-
-
-
-
-
