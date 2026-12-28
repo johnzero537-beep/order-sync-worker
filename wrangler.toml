@@ -1,14 +1,17 @@
-#
 name = "order-sync-api"
-main = "_worker.js"
+main = "src/index.js"
 compatibility_date = "2024-11-06"
 workers_dev = true
 keep_vars = true
 compatibility_flags = []
 
+[observability]
+enabled = true
+
 [[kv_namespaces]]
 binding = "KV"
 id = "728d7511ff5b45bca34babbc76eb2ce7"
+
 
 
 
